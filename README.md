@@ -1,6 +1,6 @@
 ### Hi, I'm Celio 👋
 
-**Economist who designs AI workflows for business problems.** Based in Barcelona.
+**Entrepreneur who designs AI workflows for business problems.** Based in Barcelona.
 
 I spent a decade on the business side: equity research at Banco Fator, LatAm treasury at General Electric, then co-founder and CEO of Happy Code Spain, which I grew from zero to 100+ partner schools and 5,000+ students. Now I build AI-powered tools the way I used to build businesses: I start from the decision someone needs to make, design the workflow around it, and let AI agents do most of the building under clear rules.
 
