@@ -11,6 +11,7 @@ I don't come from a software engineering background. My projects are my proof th
 | Project | What it does | Built with |
 |---|---|---|
 | [**Flight & Ticket**](https://github.com/celiofeltrinjr10/flight-and-ticket) | Flexible-date fare tracker for Europe ↔ Brazil: when to fly, which option to buy, buy now or wait. Runs daily on its own, with a team of 5 AI agents (product, UX, UI, data, QA) under founder approval. | Python, Playwright, GitHub Actions, Next.js, Claude |
+| [**Education Programme Platform**](https://github.com/celiofeltrinjr10/education-platform-case-study) *(case study)* | Attendance, assessments and impact indicators for educational and after-school programmes. Teachers take attendance in under 30 seconds; managers get occupancy and dropout data for funders. Privacy enforced in the database (Brazil's LGPD), built with 5 AI agents incl. security review. | Next.js, Supabase, Row Level Security, Playwright, Claude Code |
 | [**Public Tender Monitor**](https://github.com/celiofeltrinjr10/monitor-licitacoes) | Finds R$100M+ infrastructure tenders on Brazil's national procurement portal for a construction company's bid team, and feeds them into the spreadsheet the team already uses. | Python, PNCP API, Streamlit |
 
 #### How I work
